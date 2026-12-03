@@ -8,8 +8,8 @@ title: "Speisekarte"
 categories:
   - name: "Krosses Hähnchen"
     items:
-      - name: "Hähnchen Trio*"
-        description: "Bruststreifen, Schenkel o. Knochen & Keule"
+      - name: "Hähnchen Duo*"
+        description: "Bruststreifen & Schenkel o. Knochen"
         price: 8.50
       - name: "3 Bruststreifen*"
         price: 6
@@ -43,8 +43,6 @@ categories:
         price: 9
       - name: "Kibbeling"
         price: 6
-      - name: "gebratene Garnelen"
-        price: 10
 
   - name: "Beilagen"
     items:

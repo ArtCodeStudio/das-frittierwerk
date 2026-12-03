@@ -28,9 +28,11 @@ menus:
   - number: 4
     name: "Pommes, Guacamole, Tomatensalsa* & Nachos"
     variants:
-      - name: "mit Hähnchen Trio*"
+      - name: "mit Hähnchen Duo*"
         price: 19.50
       - name: "mit Hähnchenbruststreifen*"
+        price: 17
+      - name: "mit Schnitzel"
         price: 17
       - name: "mit Hähnchenschenkel*"
         price: 16
@@ -38,9 +40,11 @@ menus:
   - number: 5
     name: "Pommes, Mango-Chili-Chutney, Currymayo* & gerösteter Sesam"
     variants:
-      - name: "mit Hähnchen Trio*"
+      - name: "mit Hähnchen Duo*"
         price: 19
       - name: "mit Hähnchenbruststreifen*"
+        price: 16.50
+      - name: "mit Schnitzel"
         price: 16.50
       - name: "mit Hähnchenschenkel*"
         price: 15.50
@@ -48,9 +52,11 @@ menus:
   - number: 6
     name: "Pommes, Trüffelmayo* & Parmesan"
     variants:
-      - name: "mit Hähnchen Trio*"
+      - name: "mit Hähnchen Duo*"
         price: 19.50
       - name: "mit Hähnchenbruststreifen*"
+        price: 17
+      - name: "mit Schnitzel"
         price: 17
       - name: "mit Hähnchenschenkel*"
         price: 16

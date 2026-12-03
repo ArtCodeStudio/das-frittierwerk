@@ -4,7 +4,7 @@
 
 Krosses Hähnchen, knusprige Pommes, Fisch, Wurst und mehr — frisch zubereitet zum Abholen. Diese Website ist vollständig Open Source und wird automatisch über GitHub Pages bereitgestellt.
 
-> **Feuerweg 1, 27639 Wurster Nordseeküste** · Tel. [04741 9818661](tel:04741981866) · Di–Sa 11:30–14:30 & 16:30–20:00
+> **Feuerweg 1, 27639 Wurster Nordseeküste** · Tel. [04741 9818661](tel:04741981866) · täglich 11:00–14:30 & 16:30–20:00
 
 <p align="center">
   <img src="doc/preview.png" alt="Das Frittierwerk – Desktop- und Mobile-Ansicht" width="820">
@@ -56,8 +56,8 @@ Alle Texte, Preise und Öffnungszeiten werden über einfache Textdateien verwalt
 In [`src/content/menu.yml`](src/content/menu.yml) steht z. B.:
 
 ```yaml
-- name: "Hähnchen Trio*"
-  description: "Bruststreifen, Schenkel o. Knochen & Keule"
+- name: "Hähnchen Duo*"
+  description: "Bruststreifen & Schenkel o. Knochen"
   price: 8.50
 ```
 
@@ -69,12 +69,10 @@ In [`src/content/contact.yml`](src/content/contact.yml):
 
 ```yaml
 hours:
-  - label: "Dienstag – Samstag"
-    times: "11:30 – 14:30 & 16:30 – 20:00"
-  - label: "Sonntag & Montag"
-    times: "Ruhetage"
+  - label: "Täglich"
+    times: "11:00 – 14:30 & 16:30 – 20:00"
 
-hours_short: "Di–Sa 11:30–14:30 & 16:30–20:00 | So & Mo Ruhetage"
+hours_short: "Täglich 11:00–14:30 & 16:30–20:00"
 ```
 
 > **Wichtig:** Sowohl `hours` (für die Kontaktseite) als auch `hours_short` (für den Footer) aktualisieren!
@@ -93,7 +91,7 @@ images:
 
 ### Hinweis zum Stern ★
 
-In der Speisekarte steht `*` hinter hausgemachten Spezialitäten (z. B. `Hähnchen Trio*`). Auf der Website wird das `*` automatisch als goldener Stern ★ dargestellt.
+In der Speisekarte steht `*` hinter hausgemachten Spezialitäten (z. B. `Hähnchen Duo*`). Auf der Website wird das `*` automatisch als goldener Stern ★ dargestellt.
 
 ---
 
