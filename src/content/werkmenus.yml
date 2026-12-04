@@ -8,7 +8,7 @@ subtitle: "Je Menü ein 0,33l Getränk inklusive!"
 
 menus:
   - number: 1
-    name: "Falafel"
+    name: "Falafel*"
     description: "mit Pommes & Minzjoghurt*"
     price: 15.50
 
@@ -32,7 +32,7 @@ menus:
         price: 19.50
       - name: "mit Hähnchenbruststreifen*"
         price: 17
-      - name: "mit Schnitzel"
+      - name: "mit Schnitzel*"
         price: 17
       - name: "mit Hähnchenschenkel*"
         price: 16
@@ -44,7 +44,7 @@ menus:
         price: 19
       - name: "mit Hähnchenbruststreifen*"
         price: 16.50
-      - name: "mit Schnitzel"
+      - name: "mit Schnitzel*"
         price: 16.50
       - name: "mit Hähnchenschenkel*"
         price: 15.50
@@ -56,7 +56,7 @@ menus:
         price: 19.50
       - name: "mit Hähnchenbruststreifen*"
         price: 17
-      - name: "mit Schnitzel"
+      - name: "mit Schnitzel*"
         price: 17
       - name: "mit Hähnchenschenkel*"
         price: 16

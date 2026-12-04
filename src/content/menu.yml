@@ -15,8 +15,6 @@ categories:
         price: 6
       - name: "1 Schenkel* ohne Knochen"
         price: 5
-      - name: "3 Keulen*"
-        price: 4.50
 
   - name: "Wurst"
     items:
@@ -27,7 +25,9 @@ categories:
 
   - name: "Veggie"
     items:
-      - name: "Falafel Bällchen"
+      - name: "Falafel Bällchen*"
+        price: 7.50
+      - name: "gebackene Champignons*"
         price: 7.50
 
   - name: "Kids"
@@ -52,7 +52,7 @@ categories:
         price: 4
       - name: "Pommes groß"
         price: 5
-      - name: "Caesar Salad"
+      - name: "Caesar Salad*"
         description: "mit Parmesan-Joghurt-Dressing"
         price: 5
       - name: "Kartoffelsalat*"
@@ -62,9 +62,9 @@ categories:
     items:
       - name: "Ketchup, Mayo, Senf, Frühlingslauch"
         price: 0.50
-      - name: "Aioli*, Currymayo*, Paprikamayo*, Minzjoghurt*, »Bruschetta«"
+      - name: "Aioli*, Chili-Aioli*, Currymayo*, Paprikamayo*, Minzjoghurt*, »Bruschetta«"
         price: 1.50
-      - name: "Remoulade*, Sour Cream, Currysauce*, Tomatensalsa*, Parmesan"
+      - name: "Remoulade*, Sour Cream*, Currysauce*, Tomatensalsa*, Parmesan"
         price: 2
       - name: "Käsesauce, Guacamole, Mango-Chili-Chutney, Trüffelmayo*"
         price: 2.50
