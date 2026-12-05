@@ -22,6 +22,8 @@ categories:
         price: 4.50
       - name: "Duroc Bratwurst"
         price: 4
+      - name: "Currywurst"
+        price: 4.50
 
   - name: "Veggie"
     items:
