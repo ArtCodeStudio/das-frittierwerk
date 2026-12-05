@@ -24,6 +24,8 @@ menus:
         price: 13
       - name: "mit Duroc Bratwurst"
         price: 12.50
+      - name: "mit Currywurst"
+        price: 13
 
   - number: 4
     name: "Pommes, Guacamole, Tomatensalsa* & Nachos"
